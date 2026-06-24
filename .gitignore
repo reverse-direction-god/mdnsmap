@@ -1,0 +1,6 @@
+mdnsmap.exe
+*.exe
+*.test
+coverage.out
+.idea/
+.vscode/
